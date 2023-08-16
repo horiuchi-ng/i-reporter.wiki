@@ -189,8 +189,14 @@ http://localhost:3000/api/v1/list/get_order_number
 ④トークン「nihuidoaanca88」を記載
 
 ⑤対象の項目に表示させたいフィールドを選択
+![image](https://github.com/horiuchi-ng/i-reporter/assets/81798802/7a7bee76-a9cb-446c-b12d-e5e7de3b8c67)
+![image](https://github.com/horiuchi-ng/i-reporter/assets/81798802/026e23b6-714c-4220-9acb-a02cc76c7a4b)
+
+
 
 ⑥渡したいパラメータを設定
+![image](https://github.com/horiuchi-ng/i-reporter/assets/81798802/9ae91dde-c25a-4456-81ee-afc5b7440748)
+
 ※SQLのwhere句で指定するものを設定する
 ```
 "basequery": "select distinct(nrkm0425) from picim.vo_polodr管理 where nrkm0436 = :brand",
