@@ -39,14 +39,20 @@ gateway/actions/get_brand.json<br>
 例：重合製造指図ビューから品種CDを取得する場合
 ```
 {
-    "datasource": "picim", // 上のjsonファイルの名前
-    "basequery": "select distinct(nrkm0436) as 品種CD from picim.vo_polodr管理 where nrkm0436 is not null",
+    "datasource": "picim",
+    "basequery": "select distinct(nrkm0425) from picim.vo_polodr管理 where nrkm0436 = :brand",
+    "params": [
+        {
+            "name": "brand",
+            "type": "string"
+        }
+    ],
     "fields": [
         {
-            "no": 1, // １から開始される連番
-            "name": "品種", // 項目名
-            "type": "text",　// データ型。text,numeric, date, time, boolなど
-            "item": "nrkm0436" // selectしてくるカラム名
+            "no": 1,
+            "name": "ポリマーNO",
+            "type": "text",
+            "item": "nrkm0425"
         }
     ]
 }
