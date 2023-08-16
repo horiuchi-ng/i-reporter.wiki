@@ -180,6 +180,7 @@ except Exception as e:
 # get-order_numberはjsonファイルの名前
 http://localhost:3000/api/v1/list/get_order_number
 ```
+④トークン「nihuidoaanca88」を記載
 
 
 
