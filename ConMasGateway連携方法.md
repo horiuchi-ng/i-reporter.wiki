@@ -36,7 +36,7 @@ gateway/config/datasources/picim.json （任意のファイル名でOK）
 
 **＜アクションファイル＞**<br>
 gateway/actions/get_brand.json<br>
-例：重合製造指図ビューから品種CDを取得する場合
+例：重合製造指図ビューからポリマーNOを取得する場合
 ```
 {
     "datasource": "picim",
