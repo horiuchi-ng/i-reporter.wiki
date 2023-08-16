@@ -8,6 +8,7 @@
 1. [JSONファイルを作成](#JSONファイルを作成)
 1. [Pythonコードの実装](#Pythonコードの実装)
 1. [ConMasDesignerでURLを記載](#ConMasDesignerでURLを記載)
+1. [動作確認](#動作確認)
 
 ## ざっくりな流れ
 ```
@@ -209,5 +210,6 @@ http://localhost:3000/api/v1/list/get_order_number
 ```
 
 
-
+## 動作確認
+i-reporterのアプリで正常に動くことを確認する
 
