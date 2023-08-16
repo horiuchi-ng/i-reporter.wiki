@@ -3,6 +3,10 @@
 ※未実施の場合はこちら→ https://cimtops-support.com/i-Reporter/ja/manual-jp/gateway-iot-manual-jp<br>
 * ConMasGatewayのマニュアルをある程度理解していること
 
+## 目次
+1. [ざっくりな流れ](#ざっくりな流れ)
+1. [JSONファイルを作成](#JSONファイルを作成)
+
 ## ざっくりな流れ
 ```
 JSONファイルを作成
