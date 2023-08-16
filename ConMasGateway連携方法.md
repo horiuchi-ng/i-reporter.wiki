@@ -187,7 +187,7 @@ except Exception as e:
 # get-order_numberはjsonファイルの名前
 http://localhost:3000/api/v1/list/get_order_number
 ```
-④トークン「nihuidoaanca88」を記載
+④トークンを記載　※defaultljsonのtokenの値を書く
 
 ⑤対象の項目に表示させたいフィールドを選択
 ![image](https://github.com/horiuchi-ng/i-reporter/assets/81798802/7a7bee76-a9cb-446c-b12d-e5e7de3b8c67)
