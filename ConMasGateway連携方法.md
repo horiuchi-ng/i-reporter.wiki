@@ -178,7 +178,7 @@ except Exception as e:
 
 ## ConMasDesignerでURLを記載
 例：重合作業ノートの場合
-![image](https://github.com/horiuchi-ng/i-reporter/assets/81798802/9f5915d2-2895-4cd3-b8e5-d8dd4191ffc6)<br>
+![image](https://github.com/horiuchi-ng/i-reporter/assets/81798802/68811344-bc65-4146-9263-9d234f38ef42)<br>
 ①ゲートウェイ連携する場合種別はアクションorマスター選択を使います（マスター選択を使うのがほとんどになると思います）<br>
 ②マスター選択の場合Gateway連携を選択<br>
 ③URLを記載
